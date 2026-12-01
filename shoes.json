@@ -1,0 +1,322 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2026-12-01",
+  "notes": "length_offset is in US size units (negative = runs short, positive = runs long).",
+  "shoes": [
+    {
+      "id": "nike-air-zoom-pegasus-41",
+      "brand": "Nike",
+      "model": "Air Zoom Pegasus 41",
+      "category": "running",
+      "gender": "unisex",
+      "length_offset": -0.5,
+      "width_profile": "standard",
+      "fit_notes": "Runs about 0.5 size small for many runners; secure heel and slightly snug forefoot.",
+      "size_chart": [
+        { "cm": 25.0, "mm": 250, "mondo": 250, "us_m": 7.0, "us_w": 8.5, "uk": 6.0, "eu": 40.0 },
+        { "cm": 25.5, "mm": 255, "mondo": 255, "us_m": 7.5, "us_w": 9.0, "uk": 6.5, "eu": 40.5 },
+        { "cm": 26.0, "mm": 260, "mondo": 260, "us_m": 8.0, "us_w": 9.5, "uk": 7.0, "eu": 41.0 },
+        { "cm": 26.5, "mm": 265, "mondo": 265, "us_m": 8.5, "us_w": 10.0, "uk": 7.5, "eu": 42.0 },
+        { "cm": 27.0, "mm": 270, "mondo": 270, "us_m": 9.0, "us_w": 10.5, "uk": 8.0, "eu": 42.5 },
+        { "cm": 27.5, "mm": 275, "mondo": 275, "us_m": 9.5, "us_w": 11.0, "uk": 8.5, "eu": 43.0 },
+        { "cm": 28.0, "mm": 280, "mondo": 280, "us_m": 10.0, "us_w": 11.5, "uk": 9.0, "eu": 44.0 },
+        { "cm": 28.5, "mm": 285, "mondo": 285, "us_m": 10.5, "us_w": 12.0, "uk": 9.5, "eu": 44.5 },
+        { "cm": 29.0, "mm": 290, "mondo": 290, "us_m": 11.0, "us_w": 12.5, "uk": 10.0, "eu": 45.0 }
+      ]
+    },
+    {
+      "id": "nike-air-force-1-07",
+      "brand": "Nike",
+      "model": "Air Force 1 '07",
+      "category": "casual",
+      "gender": "unisex",
+      "length_offset": 0.0,
+      "width_profile": "standard",
+      "fit_notes": "True-to-size for most, with a slightly roomier toe box than performance runners.",
+      "size_chart": [
+        { "cm": 25.0, "mm": 250, "mondo": 250, "us_m": 7.0, "us_w": 8.5, "uk": 6.0, "eu": 40.0 },
+        { "cm": 25.5, "mm": 255, "mondo": 255, "us_m": 7.5, "us_w": 9.0, "uk": 6.5, "eu": 40.5 },
+        { "cm": 26.0, "mm": 260, "mondo": 260, "us_m": 8.0, "us_w": 9.5, "uk": 7.0, "eu": 41.0 },
+        { "cm": 26.5, "mm": 265, "mondo": 265, "us_m": 8.5, "us_w": 10.0, "uk": 7.5, "eu": 42.0 },
+        { "cm": 27.0, "mm": 270, "mondo": 270, "us_m": 9.0, "us_w": 10.5, "uk": 8.0, "eu": 42.5 },
+        { "cm": 27.5, "mm": 275, "mondo": 275, "us_m": 9.5, "us_w": 11.0, "uk": 8.5, "eu": 43.0 },
+        { "cm": 28.0, "mm": 280, "mondo": 280, "us_m": 10.0, "us_w": 11.5, "uk": 9.0, "eu": 44.0 },
+        { "cm": 28.5, "mm": 285, "mondo": 285, "us_m": 10.5, "us_w": 12.0, "uk": 9.5, "eu": 44.5 },
+        { "cm": 29.0, "mm": 290, "mondo": 290, "us_m": 11.0, "us_w": 12.5, "uk": 10.0, "eu": 45.0 }
+      ]
+    },
+    {
+      "id": "hoka-clifton-9",
+      "brand": "Hoka",
+      "model": "Clifton 9",
+      "category": "running",
+      "gender": "unisex",
+      "length_offset": -0.5,
+      "width_profile": "standard",
+      "fit_notes": "Often fits about half a size short; soft upper with medium forefoot volume.",
+      "size_chart": [
+        { "cm": 25.0, "mm": 250, "mondo": 250, "us_m": 7.0, "us_w": 8.5, "uk": 6.0, "eu": 40.0 },
+        { "cm": 25.5, "mm": 255, "mondo": 255, "us_m": 7.5, "us_w": 9.0, "uk": 6.5, "eu": 40.5 },
+        { "cm": 26.0, "mm": 260, "mondo": 260, "us_m": 8.0, "us_w": 9.5, "uk": 7.0, "eu": 41.5 },
+        { "cm": 26.5, "mm": 265, "mondo": 265, "us_m": 8.5, "us_w": 10.0, "uk": 7.5, "eu": 42.0 },
+        { "cm": 27.0, "mm": 270, "mondo": 270, "us_m": 9.0, "us_w": 10.5, "uk": 8.0, "eu": 42.5 },
+        { "cm": 27.5, "mm": 275, "mondo": 275, "us_m": 9.5, "us_w": 11.0, "uk": 8.5, "eu": 43.5 },
+        { "cm": 28.0, "mm": 280, "mondo": 280, "us_m": 10.0, "us_w": 11.5, "uk": 9.0, "eu": 44.0 },
+        { "cm": 28.5, "mm": 285, "mondo": 285, "us_m": 10.5, "us_w": 12.0, "uk": 9.5, "eu": 44.5 },
+        { "cm": 29.0, "mm": 290, "mondo": 290, "us_m": 11.0, "us_w": 12.5, "uk": 10.0, "eu": 45.5 }
+      ]
+    },
+    {
+      "id": "hoka-bondi-8",
+      "brand": "Hoka",
+      "model": "Bondi 8",
+      "category": "running",
+      "gender": "unisex",
+      "length_offset": 0.0,
+      "width_profile": "wide",
+      "fit_notes": "Plush and high-volume fit; length is closer to true-to-size than prior Bondi versions.",
+      "size_chart": [
+        { "cm": 25.0, "mm": 250, "mondo": 250, "us_m": 7.0, "us_w": 8.5, "uk": 6.0, "eu": 40.0 },
+        { "cm": 25.5, "mm": 255, "mondo": 255, "us_m": 7.5, "us_w": 9.0, "uk": 6.5, "eu": 40.5 },
+        { "cm": 26.0, "mm": 260, "mondo": 260, "us_m": 8.0, "us_w": 9.5, "uk": 7.0, "eu": 41.5 },
+        { "cm": 26.5, "mm": 265, "mondo": 265, "us_m": 8.5, "us_w": 10.0, "uk": 7.5, "eu": 42.0 },
+        { "cm": 27.0, "mm": 270, "mondo": 270, "us_m": 9.0, "us_w": 10.5, "uk": 8.0, "eu": 42.5 },
+        { "cm": 27.5, "mm": 275, "mondo": 275, "us_m": 9.5, "us_w": 11.0, "uk": 8.5, "eu": 43.5 },
+        { "cm": 28.0, "mm": 280, "mondo": 280, "us_m": 10.0, "us_w": 11.5, "uk": 9.0, "eu": 44.0 },
+        { "cm": 28.5, "mm": 285, "mondo": 285, "us_m": 10.5, "us_w": 12.0, "uk": 9.5, "eu": 44.5 },
+        { "cm": 29.0, "mm": 290, "mondo": 290, "us_m": 11.0, "us_w": 12.5, "uk": 10.0, "eu": 45.5 }
+      ]
+    },
+    {
+      "id": "brooks-ghost-16",
+      "brand": "Brooks",
+      "model": "Ghost 16",
+      "category": "running",
+      "gender": "unisex",
+      "length_offset": 0.0,
+      "width_profile": "standard",
+      "fit_notes": "Consistent true-to-size trainer with moderate toe-box space.",
+      "size_chart": [
+        { "cm": 25.0, "mm": 250, "mondo": 250, "us_m": 7.0, "us_w": 8.5, "uk": 6.0, "eu": 40.0 },
+        { "cm": 25.5, "mm": 255, "mondo": 255, "us_m": 7.5, "us_w": 9.0, "uk": 6.5, "eu": 40.5 },
+        { "cm": 26.0, "mm": 260, "mondo": 260, "us_m": 8.0, "us_w": 9.5, "uk": 7.0, "eu": 41.0 },
+        { "cm": 26.5, "mm": 265, "mondo": 265, "us_m": 8.5, "us_w": 10.0, "uk": 7.5, "eu": 42.0 },
+        { "cm": 27.0, "mm": 270, "mondo": 270, "us_m": 9.0, "us_w": 10.5, "uk": 8.0, "eu": 42.5 },
+        { "cm": 27.5, "mm": 275, "mondo": 275, "us_m": 9.5, "us_w": 11.0, "uk": 8.5, "eu": 43.0 },
+        { "cm": 28.0, "mm": 280, "mondo": 280, "us_m": 10.0, "us_w": 11.5, "uk": 9.0, "eu": 44.0 },
+        { "cm": 28.5, "mm": 285, "mondo": 285, "us_m": 10.5, "us_w": 12.0, "uk": 9.5, "eu": 44.5 },
+        { "cm": 29.0, "mm": 290, "mondo": 290, "us_m": 11.0, "us_w": 12.5, "uk": 10.0, "eu": 45.0 }
+      ]
+    },
+    {
+      "id": "adidas-ultraboost-light",
+      "brand": "Adidas",
+      "model": "Ultraboost Light",
+      "category": "running",
+      "gender": "unisex",
+      "length_offset": -0.5,
+      "width_profile": "standard",
+      "fit_notes": "Slightly short through the forefoot; many runners go up half a size.",
+      "size_chart": [
+        { "cm": 25.0, "mm": 250, "mondo": 250, "us_m": 7.0, "us_w": 8.5, "uk": 6.5, "eu": 40.0 },
+        { "cm": 25.5, "mm": 255, "mondo": 255, "us_m": 7.5, "us_w": 9.0, "uk": 7.0, "eu": 40.7 },
+        { "cm": 26.0, "mm": 260, "mondo": 260, "us_m": 8.0, "us_w": 9.5, "uk": 7.5, "eu": 41.3 },
+        { "cm": 26.5, "mm": 265, "mondo": 265, "us_m": 8.5, "us_w": 10.0, "uk": 8.0, "eu": 42.0 },
+        { "cm": 27.0, "mm": 270, "mondo": 270, "us_m": 9.0, "us_w": 10.5, "uk": 8.5, "eu": 42.7 },
+        { "cm": 27.5, "mm": 275, "mondo": 275, "us_m": 9.5, "us_w": 11.0, "uk": 9.0, "eu": 43.3 },
+        { "cm": 28.0, "mm": 280, "mondo": 280, "us_m": 10.0, "us_w": 11.5, "uk": 9.5, "eu": 44.0 },
+        { "cm": 28.5, "mm": 285, "mondo": 285, "us_m": 10.5, "us_w": 12.0, "uk": 10.0, "eu": 44.7 },
+        { "cm": 29.0, "mm": 290, "mondo": 290, "us_m": 11.0, "us_w": 12.5, "uk": 10.5, "eu": 45.3 }
+      ]
+    },
+    {
+      "id": "adidas-samba-og",
+      "brand": "Adidas",
+      "model": "Samba OG",
+      "category": "casual",
+      "gender": "unisex",
+      "length_offset": 0.0,
+      "width_profile": "narrow",
+      "fit_notes": "Classic narrow profile through midfoot and toe; true length but snug volume.",
+      "size_chart": [
+        { "cm": 25.0, "mm": 250, "mondo": 250, "us_m": 7.0, "us_w": 8.5, "uk": 6.5, "eu": 40.0 },
+        { "cm": 25.5, "mm": 255, "mondo": 255, "us_m": 7.5, "us_w": 9.0, "uk": 7.0, "eu": 40.7 },
+        { "cm": 26.0, "mm": 260, "mondo": 260, "us_m": 8.0, "us_w": 9.5, "uk": 7.5, "eu": 41.3 },
+        { "cm": 26.5, "mm": 265, "mondo": 265, "us_m": 8.5, "us_w": 10.0, "uk": 8.0, "eu": 42.0 },
+        { "cm": 27.0, "mm": 270, "mondo": 270, "us_m": 9.0, "us_w": 10.5, "uk": 8.5, "eu": 42.7 },
+        { "cm": 27.5, "mm": 275, "mondo": 275, "us_m": 9.5, "us_w": 11.0, "uk": 9.0, "eu": 43.3 },
+        { "cm": 28.0, "mm": 280, "mondo": 280, "us_m": 10.0, "us_w": 11.5, "uk": 9.5, "eu": 44.0 },
+        { "cm": 28.5, "mm": 285, "mondo": 285, "us_m": 10.5, "us_w": 12.0, "uk": 10.0, "eu": 44.7 },
+        { "cm": 29.0, "mm": 290, "mondo": 290, "us_m": 11.0, "us_w": 12.5, "uk": 10.5, "eu": 45.3 }
+      ]
+    },
+    {
+      "id": "new-balance-fresh-foam-x-1080-v13",
+      "brand": "New Balance",
+      "model": "Fresh Foam X 1080 v13",
+      "category": "running",
+      "gender": "unisex",
+      "length_offset": 0.0,
+      "width_profile": "wide",
+      "fit_notes": "Generous forefoot compared with many daily trainers; true length with plush upper.",
+      "size_chart": [
+        { "cm": 25.0, "mm": 250, "mondo": 250, "us_m": 7.0, "us_w": 8.5, "uk": 6.5, "eu": 40.5 },
+        { "cm": 25.5, "mm": 255, "mondo": 255, "us_m": 7.5, "us_w": 9.0, "uk": 7.0, "eu": 41.0 },
+        { "cm": 26.0, "mm": 260, "mondo": 260, "us_m": 8.0, "us_w": 9.5, "uk": 7.5, "eu": 41.5 },
+        { "cm": 26.5, "mm": 265, "mondo": 265, "us_m": 8.5, "us_w": 10.0, "uk": 8.0, "eu": 42.5 },
+        { "cm": 27.0, "mm": 270, "mondo": 270, "us_m": 9.0, "us_w": 10.5, "uk": 8.5, "eu": 43.0 },
+        { "cm": 27.5, "mm": 275, "mondo": 275, "us_m": 9.5, "us_w": 11.0, "uk": 9.0, "eu": 43.5 },
+        { "cm": 28.0, "mm": 280, "mondo": 280, "us_m": 10.0, "us_w": 11.5, "uk": 9.5, "eu": 44.0 },
+        { "cm": 28.5, "mm": 285, "mondo": 285, "us_m": 10.5, "us_w": 12.0, "uk": 10.0, "eu": 44.5 },
+        { "cm": 29.0, "mm": 290, "mondo": 290, "us_m": 11.0, "us_w": 12.5, "uk": 10.5, "eu": 45.0 }
+      ]
+    },
+    {
+      "id": "new-balance-990v6",
+      "brand": "New Balance",
+      "model": "990v6",
+      "category": "casual",
+      "gender": "unisex",
+      "length_offset": 0.5,
+      "width_profile": "wide",
+      "fit_notes": "Slightly long and roomy compared with many lifestyle shoes; many wearers size down 0.5.",
+      "size_chart": [
+        { "cm": 25.0, "mm": 250, "mondo": 250, "us_m": 7.0, "us_w": 8.5, "uk": 6.5, "eu": 40.5 },
+        { "cm": 25.5, "mm": 255, "mondo": 255, "us_m": 7.5, "us_w": 9.0, "uk": 7.0, "eu": 41.0 },
+        { "cm": 26.0, "mm": 260, "mondo": 260, "us_m": 8.0, "us_w": 9.5, "uk": 7.5, "eu": 41.5 },
+        { "cm": 26.5, "mm": 265, "mondo": 265, "us_m": 8.5, "us_w": 10.0, "uk": 8.0, "eu": 42.5 },
+        { "cm": 27.0, "mm": 270, "mondo": 270, "us_m": 9.0, "us_w": 10.5, "uk": 8.5, "eu": 43.0 },
+        { "cm": 27.5, "mm": 275, "mondo": 275, "us_m": 9.5, "us_w": 11.0, "uk": 9.0, "eu": 43.5 },
+        { "cm": 28.0, "mm": 280, "mondo": 280, "us_m": 10.0, "us_w": 11.5, "uk": 9.5, "eu": 44.0 },
+        { "cm": 28.5, "mm": 285, "mondo": 285, "us_m": 10.5, "us_w": 12.0, "uk": 10.0, "eu": 44.5 },
+        { "cm": 29.0, "mm": 290, "mondo": 290, "us_m": 11.0, "us_w": 12.5, "uk": 10.5, "eu": 45.0 }
+      ]
+    },
+    {
+      "id": "converse-chuck-taylor-all-star",
+      "brand": "Converse",
+      "model": "Chuck Taylor All Star",
+      "category": "casual",
+      "gender": "unisex",
+      "length_offset": 0.5,
+      "width_profile": "narrow",
+      "fit_notes": "Classic Chuck fit runs long and narrow; many people size down by half.",
+      "size_chart": [
+        { "cm": 25.0, "mm": 250, "mondo": 250, "us_m": 7.0, "us_w": 9.0, "uk": 6.5, "eu": 39.5 },
+        { "cm": 25.5, "mm": 255, "mondo": 255, "us_m": 7.5, "us_w": 9.5, "uk": 7.0, "eu": 40.0 },
+        { "cm": 26.0, "mm": 260, "mondo": 260, "us_m": 8.0, "us_w": 10.0, "uk": 7.5, "eu": 41.0 },
+        { "cm": 26.5, "mm": 265, "mondo": 265, "us_m": 8.5, "us_w": 10.5, "uk": 8.0, "eu": 41.5 },
+        { "cm": 27.0, "mm": 270, "mondo": 270, "us_m": 9.0, "us_w": 11.0, "uk": 8.5, "eu": 42.0 },
+        { "cm": 27.5, "mm": 275, "mondo": 275, "us_m": 9.5, "us_w": 11.5, "uk": 9.0, "eu": 42.5 },
+        { "cm": 28.0, "mm": 280, "mondo": 280, "us_m": 10.0, "us_w": 12.0, "uk": 9.5, "eu": 43.0 },
+        { "cm": 28.5, "mm": 285, "mondo": 285, "us_m": 10.5, "us_w": 12.5, "uk": 10.0, "eu": 44.0 },
+        { "cm": 29.0, "mm": 290, "mondo": 290, "us_m": 11.0, "us_w": 13.0, "uk": 10.5, "eu": 44.5 }
+      ]
+    },
+    {
+      "id": "altra-torin-7",
+      "brand": "Altra",
+      "model": "Torin 7",
+      "category": "running",
+      "gender": "unisex",
+      "length_offset": 0.0,
+      "width_profile": "wide",
+      "fit_notes": "Foot-shaped toe box with zero-drop platform; true length with extra forefoot width.",
+      "size_chart": [
+        { "cm": 25.0, "mm": 250, "mondo": 250, "us_m": 7.0, "us_w": 8.5, "uk": 6.0, "eu": 40.0 },
+        { "cm": 25.5, "mm": 255, "mondo": 255, "us_m": 7.5, "us_w": 9.0, "uk": 6.5, "eu": 40.5 },
+        { "cm": 26.0, "mm": 260, "mondo": 260, "us_m": 8.0, "us_w": 9.5, "uk": 7.0, "eu": 41.0 },
+        { "cm": 26.5, "mm": 265, "mondo": 265, "us_m": 8.5, "us_w": 10.0, "uk": 7.5, "eu": 42.0 },
+        { "cm": 27.0, "mm": 270, "mondo": 270, "us_m": 9.0, "us_w": 10.5, "uk": 8.0, "eu": 42.5 },
+        { "cm": 27.5, "mm": 275, "mondo": 275, "us_m": 9.5, "us_w": 11.0, "uk": 8.5, "eu": 43.0 },
+        { "cm": 28.0, "mm": 280, "mondo": 280, "us_m": 10.0, "us_w": 11.5, "uk": 9.0, "eu": 44.0 },
+        { "cm": 28.5, "mm": 285, "mondo": 285, "us_m": 10.5, "us_w": 12.0, "uk": 9.5, "eu": 44.5 },
+        { "cm": 29.0, "mm": 290, "mondo": 290, "us_m": 11.0, "us_w": 12.5, "uk": 10.0, "eu": 45.0 }
+      ]
+    },
+    {
+      "id": "specialized-s-works-torch",
+      "brand": "Specialized",
+      "model": "S-Works Torch",
+      "category": "cycling",
+      "gender": "unisex",
+      "length_offset": -0.5,
+      "width_profile": "narrow",
+      "fit_notes": "Race-oriented fit with low volume and narrow midfoot; often requires half-size up.",
+      "size_chart": [
+        { "cm": 25.0, "mm": 250, "mondo": 250, "us_m": 7.0, "us_w": 8.5, "uk": 6.0, "eu": 39.0 },
+        { "cm": 25.5, "mm": 255, "mondo": 255, "us_m": 7.5, "us_w": 9.0, "uk": 6.5, "eu": 40.0 },
+        { "cm": 26.0, "mm": 260, "mondo": 260, "us_m": 8.0, "us_w": 9.5, "uk": 7.0, "eu": 41.0 },
+        { "cm": 26.5, "mm": 265, "mondo": 265, "us_m": 8.5, "us_w": 10.0, "uk": 7.5, "eu": 42.0 },
+        { "cm": 27.0, "mm": 270, "mondo": 270, "us_m": 9.0, "us_w": 10.5, "uk": 8.0, "eu": 43.0 },
+        { "cm": 27.5, "mm": 275, "mondo": 275, "us_m": 9.5, "us_w": 11.0, "uk": 8.5, "eu": 44.0 },
+        { "cm": 28.0, "mm": 280, "mondo": 280, "us_m": 10.0, "us_w": 11.5, "uk": 9.0, "eu": 45.0 },
+        { "cm": 28.5, "mm": 285, "mondo": 285, "us_m": 10.5, "us_w": 12.0, "uk": 9.5, "eu": 46.0 },
+        { "cm": 29.0, "mm": 290, "mondo": 290, "us_m": 11.0, "us_w": 12.5, "uk": 10.0, "eu": 47.0 }
+      ]
+    },
+    {
+      "id": "shimano-rc7",
+      "brand": "Shimano",
+      "model": "RC7 (SH-RC702)",
+      "category": "cycling",
+      "gender": "unisex",
+      "length_offset": -0.5,
+      "width_profile": "narrow",
+      "fit_notes": "Snug racing last with firm upper hold; many riders go up half size for comfort.",
+      "size_chart": [
+        { "cm": 25.0, "mm": 250, "mondo": 250, "us_m": 7.0, "us_w": 8.0, "uk": 6.0, "eu": 40.0 },
+        { "cm": 25.5, "mm": 255, "mondo": 255, "us_m": 7.5, "us_w": 8.5, "uk": 6.5, "eu": 41.0 },
+        { "cm": 26.0, "mm": 260, "mondo": 260, "us_m": 8.0, "us_w": 9.0, "uk": 7.0, "eu": 41.5 },
+        { "cm": 26.5, "mm": 265, "mondo": 265, "us_m": 8.5, "us_w": 9.5, "uk": 7.5, "eu": 42.0 },
+        { "cm": 27.0, "mm": 270, "mondo": 270, "us_m": 9.0, "us_w": 10.0, "uk": 8.0, "eu": 43.0 },
+        { "cm": 27.5, "mm": 275, "mondo": 275, "us_m": 9.5, "us_w": 10.5, "uk": 8.5, "eu": 44.0 },
+        { "cm": 28.0, "mm": 280, "mondo": 280, "us_m": 10.0, "us_w": 11.0, "uk": 9.0, "eu": 44.5 },
+        { "cm": 28.5, "mm": 285, "mondo": 285, "us_m": 10.5, "us_w": 11.5, "uk": 9.5, "eu": 45.0 },
+        { "cm": 29.0, "mm": 290, "mondo": 290, "us_m": 11.0, "us_w": 12.0, "uk": 10.0, "eu": 46.0 }
+      ]
+    },
+    {
+      "id": "asics-gel-kayano-31",
+      "brand": "ASICS",
+      "model": "GEL-Kayano 31",
+      "category": "running",
+      "gender": "unisex",
+      "length_offset": 0.0,
+      "width_profile": "standard",
+      "fit_notes": "Stability shoe with secure heel and moderate midfoot hold; generally true-to-size.",
+      "size_chart": [
+        { "cm": 25.0, "mm": 250, "mondo": 250, "us_m": 7.0, "us_w": 8.5, "uk": 6.0, "eu": 40.0 },
+        { "cm": 25.5, "mm": 255, "mondo": 255, "us_m": 7.5, "us_w": 9.0, "uk": 6.5, "eu": 40.5 },
+        { "cm": 26.0, "mm": 260, "mondo": 260, "us_m": 8.0, "us_w": 9.5, "uk": 7.0, "eu": 41.5 },
+        { "cm": 26.5, "mm": 265, "mondo": 265, "us_m": 8.5, "us_w": 10.0, "uk": 7.5, "eu": 42.0 },
+        { "cm": 27.0, "mm": 270, "mondo": 270, "us_m": 9.0, "us_w": 10.5, "uk": 8.0, "eu": 42.5 },
+        { "cm": 27.5, "mm": 275, "mondo": 275, "us_m": 9.5, "us_w": 11.0, "uk": 8.5, "eu": 43.5 },
+        { "cm": 28.0, "mm": 280, "mondo": 280, "us_m": 10.0, "us_w": 11.5, "uk": 9.0, "eu": 44.5 },
+        { "cm": 28.5, "mm": 285, "mondo": 285, "us_m": 10.5, "us_w": 12.0, "uk": 9.5, "eu": 45.0 },
+        { "cm": 29.0, "mm": 290, "mondo": 290, "us_m": 11.0, "us_w": 12.5, "uk": 10.0, "eu": 46.0 }
+      ]
+    },
+    {
+      "id": "vans-old-skool",
+      "brand": "Vans",
+      "model": "Old Skool",
+      "category": "casual",
+      "gender": "unisex",
+      "length_offset": 0.0,
+      "width_profile": "standard",
+      "fit_notes": "Generally true-to-size with a relatively flat insole and medium forefoot volume.",
+      "size_chart": [
+        { "cm": 25.0, "mm": 250, "mondo": 250, "us_m": 7.0, "us_w": 8.5, "uk": 6.0, "eu": 39.0 },
+        { "cm": 25.5, "mm": 255, "mondo": 255, "us_m": 7.5, "us_w": 9.0, "uk": 6.5, "eu": 40.0 },
+        { "cm": 26.0, "mm": 260, "mondo": 260, "us_m": 8.0, "us_w": 9.5, "uk": 7.0, "eu": 40.5 },
+        { "cm": 26.5, "mm": 265, "mondo": 265, "us_m": 8.5, "us_w": 10.0, "uk": 7.5, "eu": 41.0 },
+        { "cm": 27.0, "mm": 270, "mondo": 270, "us_m": 9.0, "us_w": 10.5, "uk": 8.0, "eu": 42.0 },
+        { "cm": 27.5, "mm": 275, "mondo": 275, "us_m": 9.5, "us_w": 11.0, "uk": 8.5, "eu": 42.5 },
+        { "cm": 28.0, "mm": 280, "mondo": 280, "us_m": 10.0, "us_w": 11.5, "uk": 9.0, "eu": 43.0 },
+        { "cm": 28.5, "mm": 285, "mondo": 285, "us_m": 10.5, "us_w": 12.0, "uk": 9.5, "eu": 44.0 },
+        { "cm": 29.0, "mm": 290, "mondo": 290, "us_m": 11.0, "us_w": 12.5, "uk": 10.0, "eu": 44.5 }
+      ]
+    }
+  ]
+}

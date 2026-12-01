@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FitMatch MVP</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <p class="badge">MVP • 100% Static Frontend</p>
+        <h1>FitMatch</h1>
+        <p>
+          Find your ideal size in a new shoe using pairs you already own and
+          love.
+        </p>
+      </header>
+
+      <main class="layout">
+        <section class="panel">
+          <div class="panel-head">
+            <h2>My Current Shoe</h2>
+            <p>Add one or more trusted pairs to improve recommendation quality.</p>
+          </div>
+
+          <form id="current-shoe-form" class="form-grid" novalidate>
+            <label>
+              Brand
+              <input
+                id="current-brand"
+                list="current-brand-options"
+                placeholder="Start typing brand..."
+                autocomplete="off"
+                required
+              />
+            </label>
+
+            <label>
+              Model
+              <input
+                id="current-model"
+                list="current-model-options"
+                placeholder="Start typing model..."
+                autocomplete="off"
+                required
+              />
+            </label>
+
+            <label>
+              Sizing System
+              <select id="current-size-system" required>
+                <option value="us_m">US Men's</option>
+                <option value="us_w">US Women's</option>
+                <option value="uk">UK</option>
+                <option value="eu">EU</option>
+                <option value="cm">Mondopoint (CM)</option>
+              </select>
+            </label>
+
+            <label>
+              Size
+              <input
+                id="current-size-value"
+                type="number"
+                step="0.5"
+                min="1"
+                placeholder="e.g. 10 or 28.0"
+                required
+              />
+            </label>
+
+            <fieldset>
+              <legend>How does this shoe fit you?</legend>
+              <div class="toggle-group">
+                <label>
+                  <input
+                    type="radio"
+                    name="fit-feedback"
+                    value="tight"
+                    required
+                  />
+                  Slightly Tight
+                </label>
+                <label>
+                  <input
+                    type="radio"
+                    name="fit-feedback"
+                    value="perfect"
+                    checked
+                  />
+                  Perfect Fit
+                </label>
+                <label>
+                  <input type="radio" name="fit-feedback" value="roomy" />
+                  Slightly Roomy
+                </label>
+              </div>
+            </fieldset>
+
+            <button type="button" id="add-closet-btn" class="btn-primary">
+              Add to My Closet
+            </button>
+          </form>
+
+          <datalist id="current-brand-options"></datalist>
+          <datalist id="current-model-options"></datalist>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <h2>My Closet</h2>
+            <p>Saved locally in your browser (localStorage).</p>
+          </div>
+          <ul id="closet-list" class="closet-list"></ul>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <h2>Target Shoe</h2>
+            <p>Select the pair you want to buy.</p>
+          </div>
+
+          <form id="target-shoe-form" class="form-grid" novalidate>
+            <label>
+              Brand
+              <input
+                id="target-brand"
+                list="target-brand-options"
+                placeholder="Start typing brand..."
+                autocomplete="off"
+                required
+              />
+            </label>
+
+            <label>
+              Model
+              <input
+                id="target-model"
+                list="target-model-options"
+                placeholder="Start typing model..."
+                autocomplete="off"
+                required
+              />
+            </label>
+
+            <label>
+              Preferred Output System
+              <select id="preferred-output-system">
+                <option value="us_m">US Men's</option>
+                <option value="us_w">US Women's</option>
+                <option value="uk">UK</option>
+                <option value="eu">EU</option>
+                <option value="cm">Mondopoint (CM)</option>
+              </select>
+            </label>
+
+            <button type="submit" class="btn-primary">Find My Size</button>
+          </form>
+
+          <datalist id="target-brand-options"></datalist>
+          <datalist id="target-model-options"></datalist>
+        </section>
+
+        <section class="panel" id="result-panel" hidden>
+          <div class="panel-head">
+            <h2>FitMatch Recommendation</h2>
+            <p id="confidence-text"></p>
+          </div>
+
+          <article class="result-card">
+            <h3 id="target-shoe-title"></h3>
+            <p class="recommended-size">
+              Recommended Size:
+              <strong id="recommended-size-main"></strong>
+            </p>
+
+            <div class="equivalent-sizes">
+              <span id="eq-usm"></span>
+              <span id="eq-usw"></span>
+              <span id="eq-uk"></span>
+              <span id="eq-eu"></span>
+              <span id="eq-cm"></span>
+            </div>
+
+            <div class="fit-breakdown">
+              <p><strong>Length Match:</strong> <span id="length-match"></span></p>
+              <p>
+                <strong>Width / Toe-box:</strong>
+                <span id="width-match"></span>
+              </p>
+              <p><strong>Fit Notes:</strong> <span id="fit-notes"></span></p>
+            </div>
+
+            <button type="button" class="btn-secondary">Check Price / Buy</button>
+          </article>
+        </section>
+      </main>
+
+      <p id="status-message" class="status-message" role="status" aria-live="polite"></p>
+    </div>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
